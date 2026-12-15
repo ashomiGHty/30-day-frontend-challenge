@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+</head>
+<body>
+    <form action="#" method="post">
+        <h1>Registration form</h1>
+    <br>
+    <fieldset>
+        <legend>student details:↓↓↓</legend>
+        <label for="fullname">Full name:</label>
+        <input type="text" id="fullname" name="fullname"
+        placeholder="Johnson thomas" required>
+        <br>
+        <label for="email">Email address:</label>
+        <input type="email" id="email" name="email"
+        placeholder="example@email.com" required>
+        <br>
+        <label for="dob">Date of birth:</label>
+        <input type="date" id="dob" name="dob">
+        <br>
+        <label for="course">Course:</label>
+        <select id="course" name="course">
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="javascript">JAVASCRIPT</option>
+        </select>
+        <p>Interests:</p>
+        <label>
+            <input type="checkbox" name="interests" value="coding">Coding
+        </label>
+        <label>
+            <input type="checkbox" name="interests" value="design">Design
+        </label>
+        <br>
+        <label for="message">Reason:</label>
+        <textarea id="message" name="message"></textarea>
+        <p>Gender:</p>
+        <label>
+            <input type="radio" name="gender" value="male">Male</label>
+            <label>
+            <input type="radio" name="gender" value="female">Female</label>
+            <br>
+            <br>
+            <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required>
+        <br>
+        <label for="confirm-password">Confirm password:</label>
+        <input type="password" id="confirm-password" 
+        name="confirm-password" required>
+        <br>
+        <button type="submit">Submit</button>
+        <br>
+        <br>
+         <button type="reset">Reset</button>
+    </fieldset>
+    </form>
+</body>
+</html>
